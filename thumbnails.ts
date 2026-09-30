@@ -59,6 +59,13 @@ export const thumbnails: Record<string, string> = {
     '2026-06-05 Stanford Dish': 'IMG_E9796.HEIC',
     // '2026-06-06 Perplexity, SF': 'IMG_E9813.HEIC',
     '2026-06-09 NVIDIA, Alviso salt flats': 'IMG_E9878.HEIC',
+    '2026-07-04 Shoreline park': 'IMG_E0186.HEIC', // IMG_E0196.HEIC, IMG_E0192.HEIC
+    '2026-07-11@17 Qingdao': 'IMG_E0436.HEIC',
+    '2026-07-17@30 Yunnan': 'IMG_E0753.HEIC', // IMG_E0997.HEIC
+    '2026-08-16 Etched shipped': 'IMG_E1895.HEIC',
+    '2026-09-06 Legion of Honor, Mile Rock Beach': 'IMG_E2075.HEIC',
+    '2026-09-20 SF Chinatown': 'IMG_E2348.HEIC',
+    '2026-09-27 Mount Sutro, Twin Peaks': 'IMG_E2543.HEIC', // IMG_E2546.HEIC
     'Misc': 'IMG_E7198.JPG',
     'Art': 'IMG_E0160.HEIC',
     'Cooking': 'IMG_E6166.HEIC',
