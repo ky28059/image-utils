@@ -66,6 +66,9 @@ export const thumbnails: Record<string, string> = {
     '2026-09-06 Legion of Honor, Mile Rock Beach': 'IMG_E2075.HEIC',
     '2026-09-20 SF Chinatown': 'IMG_E2348.HEIC',
     '2026-09-27 Mount Sutro, Twin Peaks': 'IMG_E2543.HEIC', // IMG_E2546.HEIC
+    '2026-11-08 Twin Peaks Sunset': 'IMG_E2965.HEIC',
+    '2026-12-19 Twin Peaks Sunset (again)': 'IMG_3493.HEIC',
+    '2026-12-22 Lands end': 'IMG_E3626.HEIC', // IMG_E3637.HEIC, IMG_E3592.HEIC
     'Misc': 'IMG_E7198.JPG',
     'Art': 'IMG_E0160.HEIC',
     'Cooking': 'IMG_E6166.HEIC',
