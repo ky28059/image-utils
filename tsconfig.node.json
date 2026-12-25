@@ -12,15 +12,11 @@
     "esModuleInterop": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
-    "downlevelIteration": true,
     "moduleResolution": "node16",
 
     "paths": {
       "@/*": ["./*"]
     }
   },
-
-  "ts-node": {
-    "require": ["tsconfig-paths/register"]
-  }
+  "include": ["scripts/**/*.ts"]
 }
